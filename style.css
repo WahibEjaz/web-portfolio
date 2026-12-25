@@ -44,7 +44,7 @@ main:focus { outline: none; }
 
 /* Top */
 .top { display: flex; justify-content: space-between; align-items: center; min-height: 76px; }
-.name { color: var(--text); font-size: 20px; text-decoration: none; }
+.name { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); font-size: 20px; text-decoration: none; }
 .top nav { display: flex; gap: 4px; margin-right: -14px; }
 .top nav a { white-space: nowrap; color: var(--soft); text-decoration: none; padding: 10px 14px; border-radius: var(--round); }
 .top nav a:hover { color: var(--text); background: var(--raised); }
